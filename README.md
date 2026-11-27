@@ -25,8 +25,8 @@ springdoc OpenAPI · Lombok · JUnit 5 + Testcontainers.
 ./mvnw spring-boot:run
 ```
 
-- Swagger UI: http://localhost:8080/swagger-ui.html
-- Health & Flyway: http://localhost:8080/actuator/health, http://localhost:8080/actuator/flyway
+- Swagger UI: http://localhost:8090/swagger-ui.html
+- Health & Flyway: http://localhost:8090/actuator/health, http://localhost:8090/actuator/flyway
 - Contoh request: [`http/journal-posting.http`](http/journal-posting.http)
 
 Untuk DB eksternal, set `DB_URL`, `DB_USERNAME`, dan `DB_PASSWORD`.

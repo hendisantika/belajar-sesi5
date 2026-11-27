@@ -1,5 +1,5 @@
 ### Sesi 5 - Journal Posting & General Ledger (IntelliJ HTTP Client / VS Code REST Client)
-@host = http://localhost:8080
+@host = http://localhost:8090
 
 ### Daftar akun
 GET {{host}}/api/accounts
